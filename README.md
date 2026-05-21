@@ -1,11 +1,18 @@
 # TA-OPD: Teachability-Aware On-Policy Distillation
 
-This repository contains the code used for Teachability-Aware OPD (TA-OPD), a
-token-selection extension for sampled-token on-policy distillation.  TA-OPD
+This repository is the official code release for the paper **"Not All
+Disagreement Is Learnable: Token Teachability in On-Policy Distillation"**.
+It contains the implementation of Teachability-Aware OPD (TA-OPD), a
+token-selection extension for sampled-token on-policy distillation. TA-OPD
 keeps the original OPD rollout and teacher-scoring pipeline, but applies a
 hard target-token mask so that the direct KL supervision is concentrated on
 tokens whose teacher correction is both large and locally reachable by the
 student.
+
+> **Built on Megatron-LM and slime.** TA-OPD is implemented as a lightweight
+> modification on top of [NVIDIA/Megatron-LM](https://github.com/NVIDIA/Megatron-LM)
+> and [THUDM/slime](https://github.com/THUDM/slime). We thank the Megatron-LM
+> and slime teams for releasing these training and RL infrastructure projects.
 
 ## What is included
 
